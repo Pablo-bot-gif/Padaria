@@ -1,0 +1,392 @@
+<!--
+AF - Avaliação Final - Linguagens de Programação
+Tema do Projeto: Padaria Aconchego
+Aluno 1: Pablo Eduardo da Silva Armando - RA: 250874
+Professor: Abimael de Oliveira
+Data de entrega: 07/06
+-->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padaria Aconchego - Contato</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <div>
+                        Padaria Aconchego
+                        <span>Feito com amor desde 1998</span>
+                    </div>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="galeria.html">Galeria</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="contato.html">Contato</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="contato-hero">
+            <div class="container">
+                <h1 class="animado">Entre em Contato</h1>
+                <div class="divisor mx-auto"></div>
+                <p class="animado animado-delay-1">Fale conosco para encomendas, duvidas ou sugestoes. Adoramos ouvir voce!</p>
+            </div>
+        </section>
+
+        <section class="contato-section" id="formulario">
+            <div class="container">
+                <div class="row g-5">
+
+                    <div class="col-lg-7">
+                        <div class="form-card">
+                            <h2>Envie sua Mensagem</h2>
+                            <p class="subtitulo">Preencha o formulario abaixo e entraremos em contato em ate 24 horas.</p>
+
+                            <div id="alertaFormulario" style="display:none;" role="alert"></div>
+
+                            <form id="formContato" action="#" method="post" novalidate>
+
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <div class="mb-3">
+                                            <label for="nome" class="form-label">Nome completo *</label>
+                                            <input type="text" id="nome" name="nome" class="form-control" placeholder="Seu nome completo" required minlength="3">
+                                        </div>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <div class="mb-3">
+                                            <label for="email" class="form-label">E-mail *</label>
+                                            <input type="email" id="email" name="email" class="form-control" placeholder="seu@email.com" required>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <div class="mb-3">
+                                            <label for="telefone" class="form-label">Telefone / WhatsApp</label>
+                                            <input type="tel" id="telefone" name="telefone" class="form-control" placeholder="(15) 90000-0000">
+                                        </div>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <div class="mb-3">
+                                            <label for="assunto" class="form-label">Assunto *</label>
+                                            <select id="assunto" name="assunto" class="form-select" required>
+                                                <option value="">Selecione um assunto</option>
+                                                <option value="encomenda">Encomenda de Bolo</option>
+                                                <option value="encomenda-paes">Encomenda de Paes</option>
+                                                <option value="encomenda-doces">Encomenda de Doces</option>
+                                                <option value="evento">Evento / Festa</option>
+                                                <option value="duvida">Duvida</option>
+                                                <option value="sugestao">Sugestao</option>
+                                                <option value="parceria">Parceria Comercial</option>
+                                                <option value="outro">Outro</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="mensagem" class="form-label">Mensagem *</label>
+                                    <textarea id="mensagem" name="mensagem" class="form-control" rows="5" placeholder="Descreva seu pedido, duvida ou sugestao com detalhes..." required minlength="10"></textarea>
+                                </div>
+
+                                <div class="mb-4">
+                                    <label class="form-label">Como nos conheceu?</label>
+                                    <div class="d-flex flex-wrap gap-3">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="origem" id="origInstagram" value="instagram">
+                                            <label class="form-check-label" for="origInstagram">Instagram</label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="origem" id="origIndicacao" value="indicacao">
+                                            <label class="form-check-label" for="origIndicacao">Indicacao</label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="origem" id="origGoogle" value="google">
+                                            <label class="form-check-label" for="origGoogle">Google</label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="origem" id="origPassando" value="passando">
+                                            <label class="form-check-label" for="origPassando">Passei na rua</label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="origem" id="origOutro" value="outro">
+                                            <label class="form-check-label" for="origOutro">Outro</label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="mb-4">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="newsletter" name="newsletter">
+                                        <label class="form-check-label" for="newsletter">
+                                            Quero receber novidades e promocoes por e-mail
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="d-flex gap-3 flex-wrap">
+                                    <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+                                    <button type="reset" class="btn-limpar">Limpar Campos</button>
+                                </div>
+
+                                <div id="mensagemSucesso" class="mensagem-sucesso" role="alert">
+                                    Mensagem enviada com sucesso! Entraremos em contato em breve.
+                                </div>
+
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-5">
+                        <div class="info-contato-card">
+                            <h3>Fale com a Gente</h3>
+                            <p style="opacity:0.8;font-size:0.95rem;margin-bottom:28px;">Estamos sempre prontos para atender voce com o mesmo carinho que colocamos em cada produto.</p>
+
+                            <div class="info-item">
+                                <div class="icon-text">Endereco</div>
+                                <div class="texto">
+                                    <h4>Endereco</h4>
+                                    <p>Rua das Flores, 247 — Centro<br>Sorocaba — SP, CEP: 18010-080</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="icon-text">Telefone</div>
+                                <div class="texto">
+                                    <h4>Telefone / WhatsApp</h4>
+                                    <a href="tel:+5515987654321">(15) 98765-4321</a><br>
+                                    <a href="tel:+5515987654321">(15) 3322-4455</a>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="icon-text">E-mail</div>
+                                <div class="texto">
+                                    <h4>E-mail</h4>
+                                    <a href="mailto:contato@aconchego.com.br">contato@aconchego.com.br</a><br>
+                                    <a href="mailto:encomendas@aconchego.com.br">encomendas@aconchego.com.br</a>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="icon-text">Horario</div>
+                                <div class="texto">
+                                    <h4>Horario de Atendimento</h4>
+                                    <p>Segunda a Sexta: 6h as 20h<br>Sabado e Domingo: 6h as 14h</p>
+                                </div>
+                            </div>
+
+                            <div>
+                                <h4 style="font-size:0.85rem;letter-spacing:1px;text-transform:uppercase;color:var(--cor-acento);margin-bottom:12px;">Redes Sociais</h4>
+                                <div class="redes-sociais">
+                                    <a href="#" class="btn-rede">Instagram</a>
+                                    <a href="#" class="btn-rede">Facebook</a>
+                                    <a href="#" class="btn-rede">WhatsApp</a>
+                                    <a href="#" class="btn-rede">YouTube</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="horarios-section">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="titulo-section titulo-gradiente">Horario de Funcionamento</h2>
+                    <div class="divisor mx-auto"></div>
+                    <p class="subtitulo-section">Planeje sua visita e venha nos ver!</p>
+                </div>
+
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="table-responsive" style="border-radius:var(--raio);overflow:hidden;box-shadow:var(--sombra);">
+                            <table class="tabela-horarios">
+                                <thead>
+                                    <tr>
+                                        <th>Dia da Semana</th>
+                                        <th>Abertura</th>
+                                        <th>Fechamento</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Segunda-feira</td>
+                                        <td>06:00h</td>
+                                        <td>20:00h</td>
+                                        <td class="horario-aberto">Aberto</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Terca-feira</td>
+                                        <td>06:00h</td>
+                                        <td>20:00h</td>
+                                        <td class="horario-aberto">Aberto</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Quarta-feira</td>
+                                        <td>06:00h</td>
+                                        <td>20:00h</td>
+                                        <td class="horario-aberto">Aberto</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Quinta-feira</td>
+                                        <td>06:00h</td>
+                                        <td>20:00h</td>
+                                        <td class="horario-aberto">Aberto</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Sexta-feira</td>
+                                        <td>06:00h</td>
+                                        <td>20:00h</td>
+                                        <td class="horario-aberto">Aberto</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Sabado</td>
+                                        <td>06:00h</td>
+                                        <td>14:00h</td>
+                                        <td class="horario-aberto">Aberto (meio periodo)</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Domingo</td>
+                                        <td>07:00h</td>
+                                        <td>12:00h</td>
+                                        <td class="horario-aberto">Aberto (manha)</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Feriados</td>
+                                        <td>—</td>
+                                        <td>—</td>
+                                        <td class="horario-fechado">Consultar</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mapa-section">
+            <div class="container">
+                <div class="text-center mb-4">
+                    <h2 class="titulo-section titulo-gradiente">Como Chegar</h2>
+                    <div class="divisor mx-auto"></div>
+                    <p class="subtitulo-section">Rua das Flores, 247 — Centro, Sorocaba/SP</p>
+                </div>
+
+                <div class="mapa-wrapper">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3659.174671285!2d-47.45892852374567!3d-23.501276178806855!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c58b52c8c25e85%3A0x3e5c0e39a02c01f6!2sSorocaba%2C%20SP!5e0!3m2!1spt-BR!2sbr!4v1717600000000!5m2!1spt-BR!2sbr"
+                        width="100%"
+                        height="420"
+                        style="border:0; display:block;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Localizacao da Padaria Aconchego em Sorocaba, SP">
+                    </iframe>
+                </div>
+
+                <div class="row g-3 mt-4 text-center">
+                    <div class="col-md-4">
+                        <div style="background:var(--cor-cinza);padding:20px;border-radius:var(--raio);">
+                            <h4 style="font-family:'Playfair Display',serif;color:var(--cor-secundaria);font-size:1rem;margin-bottom:6px;">De Carro</h4>
+                            <p style="font-size:0.88rem;color:#7a6050;margin:0;">Estacionamento gratuito na Rua Auxiliar, a 50m da padaria</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div style="background:var(--cor-cinza);padding:20px;border-radius:var(--raio);">
+                            <h4 style="font-family:'Playfair Display',serif;color:var(--cor-secundaria);font-size:1rem;margin-bottom:6px;">De Onibus</h4>
+                            <p style="font-size:0.88rem;color:#7a6050;margin:0;">Linhas 108, 215 e 332. Ponto "Centro - Rua das Flores"</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div style="background:var(--cor-cinza);padding:20px;border-radius:var(--raio);">
+                            <h4 style="font-family:'Playfair Display',serif;color:var(--cor-secundaria);font-size:1rem;margin-bottom:6px;">A Pe</h4>
+                            <p style="font-size:0.88rem;color:#7a6050;margin:0;">A 5 minutos da Praca Central e do Calcadao do Centro</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="rodape-logo">Padaria Aconchego</div>
+                    <p class="rodape-desc">Desde 1998 oferecendo paes artesanais, bolos e doces feitos com carinho, tradicao e os melhores ingredientes para voce e sua familia.</p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Contato</h5>
+                    <ul class="rodape-links">
+                        <li><a href="#">Rua das Flores, 247 - Centro, Sorocaba/SP</a></li>
+                        <li><a href="tel:+5515987654321">(15) 98765-4321</a></li>
+                        <li><a href="mailto:contato@aconchego.com.br">contato@aconchego.com.br</a></li>
+                        <li><a href="#">Seg a Sab: 6h as 20h / Dom: 6h as 14h</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Acesso Rapido</h5>
+                    <ul class="rodape-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="galeria.html">Galeria</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="rodape-bottom">
+                <div class="container">
+                    <p>Projeto desenvolvido para a AF - Linguagens de Programacao.</p>
+                    <p>Aluno: Pablo Eduardo da Silva Armando - RA: 250874</p>
+                    <p>&copy; 2026 - Projeto academico sem fins comerciais.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="btnTopo" class="btn-topo" aria-label="Voltar ao topo">↑</button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="./js/script.js"></script>
+
+</body>
+</html>
+```

@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padaria Aconchego - Galeria</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <div>
+                        Padaria Aconchego
+                        <span>Feito com amor desde 1998</span>
+                    </div>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="galeria.html">Galeria</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contato.html">Contato</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="galeria-hero">
+            <div class="container">
+                <h1 class="animado">Galeria e Lancamentos</h1>
+                <div class="divisor mx-auto"></div>
+                <p class="animado animado-delay-1">Conheca nossa selecao completa de produtos artesanais feitos com amor</p>
+            </div>
+        </section>
+
+        <section class="filtros">
+            <div class="container text-center">
+                <p class="mb-3 fw-bold" style="color:var(--cor-secundaria)">Filtrar por categoria:</p>
+                <div>
+                    <button class="btn-filtro ativo" data-filtro="todos">Todos</button>
+                    <button class="btn-filtro" data-filtro="paes">Paes Artesanais</button>
+                    <button class="btn-filtro" data-filtro="bolos">Bolos</button>
+                    <button class="btn-filtro" data-filtro="doces">Doces</button>
+                    <button class="btn-filtro" data-filtro="lancamento">Lancamentos</button>
+                    <button class="btn-filtro" data-filtro="promocao">Promocoes</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="galeria-section">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="titulo-section titulo-gradiente">Nossos Produtos</h2>
+                    <div class="divisor mx-auto"></div>
+                    <p class="subtitulo-section">Artesanais, frescos e feitos com ingredientes selecionados</p>
+                </div>
+
+                <div class="row g-4">
+
+                    <article class="col-lg-4 col-md-6 col-sm-6" data-categoria="paes">
+                        <div class="card-galeria">
+                            <div class="img-wrapper">
+                                <img src="img/pao-frances.jpg" alt="Paes franceses crocantes recem saidos do forno">
+                            </div>
+                            <div class="card-body">
+                                <span class="badge-categoria badge-paes">Paes</span>
+                                <h3 class="card-title">Pao Frances</h3>
+                                <p class="card-text">O classico brasileiro. Crocante por fora, macio por dentro. Assado de hora em hora para garantir o frescor.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-2">
+                                    <span style="color:var(--cor-primaria);font-weight:700;font-family:'Playfair Display',serif;">R$ 0,79 / unidade</span>
+                                    <small style="color:#999;">avaliacao 5.0</small>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="col-lg-4 col-md-6 col-sm-6" data-categoria="paes">
+                        <div class="card-galeria">
+                            <div class="img-wrapper">
+                                <img src="img/pao-queijo.jpg" alt="Paes de queijo mineiro crocantes">
+                            </div>
+                            <div class="card-body">
+                                <span class="badge-categoria badge-paes">Paes</span>
+                                <h3 class="card-title">Pao de Queijo Mineiro</h3>
+                                <p class="card-text">Receita tradicional de Minas Gerais. Casquinha crocante por fora, puxa-puxa irresistivel por dentro.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-2">
+                                    <span style="color:var(--cor-primaria);font-weight:700;font-family:'Playfair Display',serif;">R$ 4,50 / unidade</span>
+                                    <small style="color:#999;">avaliacao 4.9</small>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="col-lg-4 col-md-6 col-sm-6" data-categoria="paes">
+                        <div class="card-galeria">
+                            <div class="img-wrapper">
+                                <img src="img/croissant.jpg" alt="Croissant de manteiga folhado e dourado">
+                            </div>
+                            <div class="card-body">
+                                <span class="badge-categoria badge-paes">Paes</span>
+                                <h3 class="card-title">Croissant de Manteiga</h3>
+                                <p class="card-text">Massa folhada com 27 camadas e manteiga francesa importada. Leveza e sabor em cada mordida.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-2">
+                                    <span style="color:var(--cor-primaria);font-weight:700;font-family:'Playfair Display',serif;">R$ 8,90 / unidade</span>
+                                    <small style="color:#999;">avaliacao 4.8</small>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="col-lg-4 col-md-6 col-sm-6" data-categoria="bolos">
+                        <div class="card-galeria">
+                            <div class="img-wrapper">
+                                <img src="img/bolo-chocolate.jpg" alt="Bolo de chocolate com cobertura de brigadeiro">
+                            </div>
+                            <div class="card-body">
+                                <span class="badge-categoria badge-bolos">Bolos</span>
+                                <h3 class="card-title">Bolo de Chocolate Premium</h3>
+                                <p class="card-text">Massa umida de cacau 70%, recheio de brigadeiro belga e cobertura de ganache artesanal.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-2">
+                                    <span style="color:var(--cor-primaria);font-weight:700;font-family:'Playfair Display',serif;">R$ 89,00 / kg</span>
+                                    <small style="color:#999;">avaliacao 5.0</small>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="col-lg-4 col-md-6 col-sm-6" data-categoria="bolos">
+                        <div class="card-galeria">
+                            <div class="img-wrapper">
+                                <img src="img/bolo-red-velvet.jpg" alt="Bolo red velvet com cobertura de cream cheese">
+                            </div>
+                            <div class="card-body">
+                                <span class="badge-categoria badge-bolos">Bolos</span>
+                                <h3 class="card-title">Bolo Red Velvet</h3>
+                                <p class="card-text">Massa aveludada no tom vermelho intenso, cobertura de cream cheese com baunilha e morangos frescos.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-2">
+                                    <span style="color:var(--cor-primaria);font-weight:700;font-family:'Playfair Display',serif;">R$ 95,00 / kg</span>
+                                    <small style="color:#999;">avaliacao 4.9</small>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="col-lg-4 col-md-6 col-sm-6" data-categoria="bolos">
+                        <div class="card-galeria">
+                            <div class="img-wrapper">
+                                <img src="img/bolo-pote.jpg" alt="Bolo de pote individual decorado">
+                            </div>
+                            <div class="card-body">
+                                <span class="badge-categoria badge-bolos">Bolos</span>
+                                <h3 class="card-title">Bolo de Pote Individual</h3>
+                                <p class="card-text">Praticidade e sabor em camadas. Disponivel nos sabores chocolate, morango e limao siciliano.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-2">
+                                    <span style="color:var(--cor-primaria);font-weight:700;font-family:'Playfair Display',serif;">R$ 14,90 / unidade</span>
+                                    <small style="color:#999;">avaliacao 4.8</small>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="col-lg-4 col-md-6 col-sm-6" data-categoria="doces">
+                        <div class="card-galeria">
+                            <div class="img-wrapper">
+                                <img src="img/brigadeiro.jpg" alt="Brigadeiros gourmet com granulados coloridos">
+                            </div>
+                            <div class="card-body">
+                                <span class="badge-categoria badge-doces">Doces</span>
+                                <h3 class="card-title">Brigadeiro Gourmet</h3>
+                                <p class="card-text">Feitos com chocolate belga, leite condensado caseiro e coberturas artesanais. Em 12 sabores especiais.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-2">
+                                    <span style="color:var(--cor-primaria);font-weight:700;font-family:'Playfair Display',serif;">R$ 5,50 / unidade</span>
+                                    <small style="color:#999;">avaliacao 5.0</small>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="col-lg-4 col-md-6 col-sm-6" data-categoria="doces">
+                        <div class="card-galeria">
+                            <div class="img-wrapper">
+                                <img src="img/sonho.jpg" alt="Sonho de creme polvilhado com acucar">
+                            </div>
+                            <div class="card-body">
+                                <span class="badge-categoria badge-doces">Doces</span>
+                                <h3 class="card-title">Sonho de Creme</h3>
+                                <p class="card-text">Massa frita dourada e aerada, recheada com creme de baunilha de Madagascar. Uma nuvem de sabor.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-2">
+                                    <span style="color:var(--cor-primaria);font-weight:700;font-family:'Playfair Display',serif;">R$ 6,90 / unidade</span>
+                                    <small style="color:#999;">avaliacao 4.7</small>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="col-lg-4 col-md-6 col-sm-6" data-categoria="lancamento">
+                        <div class="card-galeria">
+                            <div class="img-wrapper">
+                                <img src="img/pao-mel.jpg" alt="Pao de mel coberto com chocolate artesanal">
+                            </div>
+                            <div class="card-body">
+                                <span class="badge-categoria badge-lancamento">Lancamento</span>
+                                <h3 class="card-title">Pao de Mel Artesanal</h3>
+                                <p class="card-text">Novidade! Massa umida com especiarias, doce de leite caseiro e cobertura de chocolate 70% cacau.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-2">
+                                    <span style="color:var(--cor-primaria);font-weight:700;font-family:'Playfair Display',serif;">R$ 9,90 / unidade</span>
+                                    <small style="color:#999;">lancamento</small>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="col-lg-4 col-md-6 col-sm-6" data-categoria="promocao">
+                        <div class="card-galeria">
+                            <div class="img-wrapper">
+                                <img src="img/pao-australiano.jpg" alt="Pao australiano escuro fatiado">
+                            </div>
+                            <div class="card-body">
+                                <span class="badge-categoria badge-promocao">Promocao</span>
+                                <h3 class="card-title">Pao Australiano</h3>
+                                <p class="card-text">Pao escuro adocado com mel e melaco. Macio, aromatico e perfeito para sanduiches especiais. Na promocao!</p>
+                                <div class="d-flex justify-content-between align-items-center mt-2">
+                                    <span style="color:var(--cor-primaria);font-weight:700;font-family:'Playfair Display',serif;"><s style="opacity:0.5;font-size:0.9rem;">R$ 16,00</s> R$ 12,00 / unidade</span>
+                                    <small style="color:#c62828;font-weight:700;">-25 porcento</small>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="col-lg-4 col-md-6 col-sm-6" data-categoria="lancamento">
+                        <div class="card-galeria">
+                            <div class="img-wrapper">
+                                <img src="img/focaccia.jpg" alt="Focaccia com alecrim e azeite">
+                            </div>
+                            <div class="card-body">
+                                <span class="badge-categoria badge-lancamento">Lancamento</span>
+                                <h3 class="card-title">Focaccia com Alecrim</h3>
+                                <p class="card-text">Nova receita italiana! Massa aerada banhada em azeite extravirgem, sal grosso e alecrim fresco da horta.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-2">
+                                    <span style="color:var(--cor-primaria);font-weight:700;font-family:'Playfair Display',serif;">R$ 22,00 / unidade</span>
+                                    <small style="color:#999;">lancamento</small>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="col-lg-4 col-md-6 col-sm-6" data-categoria="promocao">
+                        <div class="card-galeria">
+                            <div class="img-wrapper">
+                                <img src="img/coxinha.jpg" alt="Coxinha frita crocante">
+                            </div>
+                            <div class="card-body">
+                                <span class="badge-categoria badge-promocao">Promocao</span>
+                                <h3 class="card-title">Coxinha Especial</h3>
+                                <p class="card-text">Massa leve e crocante, frango desfiado temperado e catupiry. Compre 5 e leve 6 esta semana!</p>
+                                <div class="d-flex justify-content-between align-items-center mt-2">
+                                    <span style="color:var(--cor-primaria);font-weight:700;font-family:'Playfair Display',serif;">R$ 7,50 / unidade</span>
+                                    <small style="color:#c62828;font-weight:700;">5 + 1</small>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="chamada-contato">
+            <div class="container text-center">
+                <h2>Faca sua Encomenda</h2>
+                <p>Encomendas de bolos, paes e doces para festas e eventos. Entre em contato com antecedencia!</p>
+                <a href="contato.html" class="btn-padaria">Entrar em Contato →</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="rodape-logo">Padaria Aconchego</div>
+                    <p class="rodape-desc">Desde 1998 oferecendo paes artesanais, bolos e doces feitos com carinho, tradicao e os melhores ingredientes para voce e sua familia.</p>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5>Navegacao</h5>
+                    <ul class="rodape-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="galeria.html">Galeria</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <h5>Categorias</h5>
+                    <ul class="rodape-links">
+                        <li><a href="galeria.html">Paes Artesanais</a></li>
+                        <li><a href="galeria.html">Bolos e Confeitaria</a></li>
+                        <li><a href="galeria.html">Doces e Sobremesas</a></li>
+                        <li><a href="galeria.html">Lancamentos</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <h5>Contato</h5>
+                    <ul class="rodape-links">
+                        <li><a href="#">Rua das Flores, 247 - Centro, Sorocaba/SP</a></li>
+                        <li><a href="tel:+5515987654321">(15) 98765-4321</a></li>
+                        <li><a href="mailto:contato@aconchego.com.br">contato@aconchego.com.br</a></li>
+                        <li><a href="#">Segunda a Domingo: 6h as 20h</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="rodape-bottom">
+                <div class="container">
+                    <p>Projeto desenvolvido para a AF - Linguagens de Programacao.</p>
+                    <p>Aluno: Pablo Eduardo da Silva Armando - RA: 250874</p>
+                    <p>&copy; 2026 - Projeto academico sem fins comerciais.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="btnTopo" class="btn-topo" aria-label="Voltar ao topo">↑</button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="./js/script.js"></script>
+
+</body>
+</html>
